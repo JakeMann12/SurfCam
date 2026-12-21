@@ -1,0 +1,1327 @@
+{
+ "spots": [
+  {
+   "id": "oceanside-harbor",
+   "name": "Oceanside Harbor",
+   "region": "North County",
+   "lat": 33.205,
+   "lon": -117.398,
+   "facing": 250
+  },
+  {
+   "id": "oceanside-pier",
+   "name": "Oceanside Pier",
+   "region": "North County",
+   "lat": 33.193,
+   "lon": -117.389,
+   "facing": 245
+  },
+  {
+   "id": "tamarack",
+   "name": "Carlsbad - Tamarack",
+   "region": "North County",
+   "lat": 33.148,
+   "lon": -117.35,
+   "facing": 255
+  },
+  {
+   "id": "terramar",
+   "name": "Terramar",
+   "region": "North County",
+   "lat": 33.127,
+   "lon": -117.338,
+   "facing": 255
+  },
+  {
+   "id": "ponto",
+   "name": "Ponto",
+   "region": "North County",
+   "lat": 33.087,
+   "lon": -117.317,
+   "facing": 250
+  },
+  {
+   "id": "beacons",
+   "name": "Beacons / Grandview",
+   "region": "North County",
+   "lat": 33.064,
+   "lon": -117.31,
+   "facing": 260
+  },
+  {
+   "id": "encinitas",
+   "name": "Moonlight / D Street",
+   "region": "North County",
+   "lat": 33.047,
+   "lon": -117.302,
+   "facing": 255
+  },
+  {
+   "id": "swamis",
+   "name": "Swami's",
+   "region": "North County",
+   "lat": 33.035,
+   "lon": -117.296,
+   "facing": 265
+  },
+  {
+   "id": "cardiff",
+   "name": "Cardiff Reef / San Elijo",
+   "region": "North County",
+   "lat": 33.015,
+   "lon": -117.284,
+   "facing": 250
+  },
+  {
+   "id": "del-mar",
+   "name": "Del Mar",
+   "region": "North County",
+   "lat": 32.958,
+   "lon": -117.272,
+   "facing": 260
+  },
+  {
+   "id": "torrey-pines",
+   "name": "Torrey Pines",
+   "region": "La Jolla",
+   "lat": 32.93,
+   "lon": -117.266,
+   "facing": 265
+  },
+  {
+   "id": "blacks",
+   "name": "Black's",
+   "region": "La Jolla",
+   "lat": 32.88,
+   "lon": -117.258,
+   "facing": 270
+  },
+  {
+   "id": "scripps",
+   "name": "Scripps / La Jolla Shores",
+   "region": "La Jolla",
+   "lat": 32.866,
+   "lon": -117.258,
+   "facing": 285,
+   "window": [
+    200,
+    330
+   ]
+  },
+  {
+   "id": "windansea",
+   "name": "Windansea",
+   "region": "La Jolla",
+   "lat": 32.83,
+   "lon": -117.284,
+   "facing": 255
+  },
+  {
+   "id": "tourmaline",
+   "name": "Tourmaline",
+   "region": "PB / MB / OB",
+   "lat": 32.805,
+   "lon": -117.265,
+   "facing": 235,
+   "default_cam": "pacific-terrace"
+  },
+  {
+   "id": "pacific-beach",
+   "name": "Pacific Beach",
+   "region": "PB / MB / OB",
+   "lat": 32.796,
+   "lon": -117.259,
+   "facing": 245
+  },
+  {
+   "id": "mission-beach",
+   "name": "Mission Beach",
+   "region": "PB / MB / OB",
+   "lat": 32.77,
+   "lon": -117.254,
+   "facing": 260
+  },
+  {
+   "id": "ocean-beach",
+   "name": "Ocean Beach",
+   "region": "PB / MB / OB",
+   "lat": 32.749,
+   "lon": -117.256,
+   "facing": 265
+  },
+  {
+   "id": "sunset-cliffs",
+   "name": "Sunset Cliffs",
+   "region": "PB / MB / OB",
+   "lat": 32.723,
+   "lon": -117.258,
+   "facing": 250
+  },
+  {
+   "id": "coronado",
+   "name": "Coronado",
+   "region": "South Bay",
+   "lat": 32.68,
+   "lon": -117.185,
+   "facing": 215,
+   "window": [
+    150,
+    255
+   ]
+  },
+  {
+   "id": "imperial-beach",
+   "name": "Imperial Beach",
+   "region": "South Bay",
+   "lat": 32.578,
+   "lon": -117.136,
+   "facing": 255
+  }
+ ],
+ "cams": [
+  {
+   "id": "oceanside-pier",
+   "name": "Oceanside Pier from the Rooftop Bar",
+   "region": "North County",
+   "where": "Oceanside",
+   "lat": 33.1952,
+   "lon": -117.3826,
+   "credit": "San Diego Web Cam",
+   "url": "https://www.youtube.com/@SanDiegoWebCam",
+   "type": "youtube",
+   "video": "cvP_F-c2Upw"
+  },
+  {
+   "id": "oceanside-west",
+   "name": "Oceanside beach, wide west view",
+   "region": "North County",
+   "where": "Oceanside",
+   "lat": 33.1948,
+   "lon": -117.3812,
+   "credit": "San Diego Web Cam",
+   "url": "https://www.youtube.com/@SanDiegoWebCam",
+   "type": "youtube",
+   "video": "OYqo4dqYjh0"
+  },
+  {
+   "id": "oceanside-surf",
+   "name": "Oceanside Pier surf cam",
+   "region": "North County",
+   "where": "Oceanside",
+   "lat": 33.1937,
+   "lon": -117.3852,
+   "credit": "Visit Oceanside x Surfline",
+   "url": "https://visitoceanside.org/",
+   "type": "iframe",
+   "src": "https://embed.cdn-surfline.com/cams/609b054b526c015dd9335c7f/3549b6ac67e4bc4f93e87416e1981571cc992056"
+  },
+  {
+   "id": "oceanside-harbor",
+   "name": "Oceanside Harbor",
+   "region": "North County",
+   "where": "Oceanside Harbor",
+   "lat": 33.207,
+   "lon": -117.3945,
+   "credit": "America's Boating Club of Oceanside",
+   "url": "https://www.youtube.com/watch?v=Cp39ybasNfQ",
+   "type": "youtube",
+   "video": "Cp39ybasNfQ"
+  },
+  {
+   "id": "carlsbad-beach",
+   "name": "Carlsbad Beach",
+   "region": "North County",
+   "where": "Carlsbad Village",
+   "lat": 33.1592,
+   "lon": -117.3519,
+   "credit": "Seashore on the Sand via HDOnTap",
+   "url": "https://hdontap.com/stream/155380/carlsbad-beach-surf-live-webcam/",
+   "type": "snapshot",
+   "views": [
+    {
+     "label": "Carlsbad Beach",
+     "src": "https://portal.hdontap.com/snapshot/carlsbad_seashoreonthesand-CUST?size=large"
+    }
+   ]
+  },
+  {
+   "id": "terramar",
+   "name": "Terramar Point",
+   "region": "North County",
+   "where": "Carlsbad",
+   "lat": 33.1268,
+   "lon": -117.3343,
+   "credit": "Hansen's Surf Shop via HDOnTap",
+   "url": "https://hdontap.com/stream/177276/terramar-point-surf-live-webcam/",
+   "type": "snapshot",
+   "views": [
+    {
+     "label": "Terramar Point",
+     "src": "https://portal.hdontap.com/snapshot/hansens_carlsbad_terra-mar-pt-CUST?size=large"
+    }
+   ]
+  },
+  {
+   "id": "moonlight-beach",
+   "name": "Moonlight Beach",
+   "region": "North County",
+   "where": "Encinitas",
+   "lat": 33.0476,
+   "lon": -117.2983,
+   "credit": "SkylineWebcams",
+   "url": "https://www.skylinewebcams.com/en/webcam/united-states/california/encinitas/encinitas-california.html",
+   "type": "link"
+  },
+  {
+   "id": "cardiff-reef",
+   "name": "Cardiff Reef",
+   "region": "North County",
+   "where": "Cardiff State Beach",
+   "lat": 33.0156,
+   "lon": -117.2818,
+   "credit": "Hansen's Surf Shop via HDOnTap",
+   "url": "https://hansensurf.com/pages/live-surf-cams-cardiff-reef-san-diego",
+   "type": "link"
+  },
+  {
+   "id": "del-mar-north",
+   "name": "Del Mar North Beach",
+   "region": "North County",
+   "where": "Del Mar",
+   "lat": 32.9725,
+   "lon": -117.2722,
+   "credit": "City of Del Mar via HDOnTap",
+   "url": "https://www.delmar.ca.us/767/Beach-Surf-Cameras",
+   "type": "snapshot",
+   "views": [
+    {
+     "label": "North Beach",
+     "src": "https://portal.hdontap.com/snapshot/hdontap_delmar_north-beach-CITY-of-DELMAR?size=large"
+    }
+   ]
+  },
+  {
+   "id": "del-mar-17th",
+   "name": "Del Mar 17th Street",
+   "region": "North County",
+   "where": "Del Mar",
+   "lat": 32.9603,
+   "lon": -117.2688,
+   "credit": "City of Del Mar via HDOnTap",
+   "url": "https://www.delmar.ca.us/767/Beach-Surf-Cameras",
+   "type": "snapshot",
+   "views": [
+    {
+     "label": "Tower cam",
+     "src": "https://portal.hdontap.com/snapshot/17th_delmar-ptz_hdontap-CITY-of-DELMAR?size=large"
+    },
+    {
+     "label": "4K wide",
+     "src": "https://portal.hdontap.com/snapshot/hdontap_delmar_17thSt_4K-CITY-of-DELMAR?size=large"
+    },
+    {
+     "label": "4K southwest",
+     "src": "https://portal.hdontap.com/snapshot/hdontap_17th_st-delmar-4k-fixed-sw-HDOT-multicam?size=large"
+    }
+   ]
+  },
+  {
+   "id": "del-mar-overlook",
+   "name": "Del Mar village overlook",
+   "region": "North County",
+   "where": "Powerhouse Park",
+   "lat": 32.9572,
+   "lon": -117.2655,
+   "credit": "City of Del Mar via HDOnTap",
+   "url": "https://www.delmar.ca.us/767/Beach-Surf-Cameras",
+   "type": "snapshot",
+   "views": [
+    {
+     "label": "Overlook",
+     "src": "https://portal.hdontap.com/snapshot/hdontap_delmar_4k-overlook-CITY-of-DELMAR?size=large"
+    }
+   ]
+  },
+  {
+   "id": "del-mar",
+   "name": "Del Mar overlook, roaming",
+   "region": "North County",
+   "where": "L'Auberge Del Mar",
+   "lat": 32.9579,
+   "lon": -117.266,
+   "credit": "Visit Del Mar Village via HDOnTap",
+   "url": "https://www.visitdelmarvillage.com/live-cam",
+   "type": "link"
+  },
+  {
+   "id": "del-mar-south",
+   "name": "Del Mar Beach South",
+   "region": "North County",
+   "where": "Torrey Pines State Beach",
+   "lat": 32.933,
+   "lon": -117.261,
+   "credit": "HDOnTap",
+   "url": "https://hdontap.com/index.php/video/stream/del_mar_beach",
+   "type": "link"
+  },
+  {
+   "id": "gliderport",
+   "name": "Torrey Pines Gliderport",
+   "region": "La Jolla",
+   "where": "Torrey Pines cliffs",
+   "lat": 32.8898,
+   "lon": -117.2516,
+   "credit": "Torrey Pines Gliderport",
+   "url": "https://www.flytorrey.com/",
+   "type": "youtube",
+   "video": "Rg-Gw28iBik"
+  },
+  {
+   "id": "scripps-north",
+   "name": "Scripps Pier",
+   "region": "La Jolla",
+   "where": "Scripps Institution of Oceanography",
+   "lat": 32.8666,
+   "lon": -117.2552,
+   "credit": "Scripps Institution of Oceanography x Surfline",
+   "url": "https://scripps.ucsd.edu/piercam",
+   "type": "iframe",
+   "src": "https://embed.cdn-surfline.com/cams/5834a0733421b20545c4b584/64ba68ebf1c960a93d1faba8f86cc16a3ed05913"
+  },
+  {
+   "id": "scripps-shores",
+   "name": "La Jolla Shores from Scripps Pier",
+   "region": "La Jolla",
+   "where": "La Jolla Shores",
+   "lat": 32.8612,
+   "lon": -117.2566,
+   "credit": "Scripps Institution of Oceanography x Surfline",
+   "url": "https://scripps.ucsd.edu/piercam",
+   "type": "iframe",
+   "src": "https://embed.cdn-surfline.com/cams/58349b9b3421b20545c4b54d/199ae31e65bf748a7c7d928332998440490cd979"
+  },
+  {
+   "id": "scripps-third",
+   "name": "Scripps Pier, second angle",
+   "region": "La Jolla",
+   "where": "Scripps Institution of Oceanography",
+   "lat": 32.8672,
+   "lon": -117.254,
+   "credit": "Scripps Institution of Oceanography x Surfline",
+   "url": "https://scripps.ucsd.edu/piercam",
+   "type": "iframe",
+   "src": "https://embed.cdn-surfline.com/cams/6082ffedf1af6f17be107235/3a41220f522cf9b263fcd26763d280c07115949a"
+  },
+  {
+   "id": "scripps-underwater",
+   "name": "Under Scripps Pier",
+   "region": "La Jolla",
+   "where": "13 feet underwater",
+   "lat": 32.8676,
+   "lon": -117.2572,
+   "credit": "Scripps Coastal Ocean Observing Lab",
+   "url": "https://scripps.ucsd.edu/piercam",
+   "type": "link"
+  },
+  {
+   "id": "ljbtc",
+   "name": "La Jolla Beach & Tennis Club",
+   "region": "La Jolla",
+   "where": "La Jolla Shores",
+   "lat": 32.8556,
+   "lon": -117.2598,
+   "credit": "La Jolla Beach & Tennis Club",
+   "url": "https://www.ljbtc.com/beach-cam/",
+   "type": "iframe",
+   "src": "https://ipcamlive.com/player/player.php?alias=6036f4de24d28&autoplay=1&mute=1"
+  },
+  {
+   "id": "lj-overlook",
+   "name": "La Jolla Shores overlook",
+   "region": "La Jolla",
+   "where": "Hotel La Jolla",
+   "lat": 32.8628,
+   "lon": -117.2489,
+   "credit": "Hotel La Jolla via HDOnTap",
+   "url": "https://hdontap.com/stream/449923/la-jolla-shores-overlook-live-webcam/",
+   "type": "link"
+  },
+  {
+   "id": "la-jolla-skyline",
+   "name": "La Jolla Cove area",
+   "region": "La Jolla",
+   "where": "La Jolla",
+   "lat": 32.85,
+   "lon": -117.2735,
+   "credit": "SkylineWebcams",
+   "url": "https://www.skylinewebcams.com/webcam/united-states/california/san-diego/la-jolla.html",
+   "type": "link"
+  },
+  {
+   "id": "windansea",
+   "name": "Windansea Beach",
+   "region": "La Jolla",
+   "where": "La Jolla",
+   "lat": 32.8303,
+   "lon": -117.2812,
+   "credit": "The Surfers View",
+   "url": "https://thesurfersview.com/live-cams/california/windansea-beach-cam-and-surf-report/",
+   "type": "link"
+  },
+  {
+   "id": "birch-kelp",
+   "name": "Birch Aquarium kelp forest",
+   "region": "La Jolla",
+   "where": "Birch Aquarium at Scripps",
+   "lat": 32.8656,
+   "lon": -117.2507,
+   "credit": "Birch Aquarium",
+   "url": "https://aquarium.ucsd.edu/kelpcam",
+   "type": "link"
+  },
+  {
+   "id": "marine-room",
+   "name": "The Marine Room beach cam",
+   "region": "La Jolla",
+   "where": "La Jolla Shores",
+   "lat": 32.8536,
+   "lon": -117.261,
+   "credit": "The Marine Room",
+   "url": "https://www.marineroom.com/beach-cam/",
+   "type": "iframe",
+   "src": "https://g1.ipcamlive.com/player/player.php?alias=62e87e7e03fa3&autoplay=1&mute=1"
+  },
+  {
+   "id": "lj-shores-hotel",
+   "name": "La Jolla Shores Hotel",
+   "region": "La Jolla",
+   "where": "La Jolla Shores",
+   "lat": 32.8577,
+   "lon": -117.2563,
+   "credit": "La Jolla Shores Hotel",
+   "url": "https://www.ljshoreshotel.com/beach-cam/",
+   "type": "iframe",
+   "src": "https://g1.ipcamlive.com/player/player.php?alias=603d26c2977cf&autoplay=1&mute=1"
+  },
+  {
+   "id": "pacific-terrace",
+   "name": "Pacific Beach live surf cam",
+   "region": "PB / MB / OB",
+   "where": "Pacific Beach, looking north to Tourmaline",
+   "lat": 32.7983,
+   "lon": -117.256,
+   "credit": "Pacific Terrace Hotel via HDOnTap",
+   "url": "https://hdontap.com/stream/186699/pacific-beach-live-surf-webcam/",
+   "type": "link",
+   "pane": true
+  },
+  {
+   "id": "pb-surfersview",
+   "name": "Pacific Beach & Crystal Pier",
+   "region": "PB / MB / OB",
+   "where": "Pacific Beach",
+   "lat": 32.7962,
+   "lon": -117.2568,
+   "credit": "The Surfers View",
+   "url": "https://thesurfersview.com/live-cams/california/pacific-beach-surf-cam-and-beach-report/",
+   "type": "link"
+  },
+  {
+   "id": "catamaran",
+   "name": "Catamaran Resort",
+   "region": "PB / MB / OB",
+   "where": "Mission Bay",
+   "lat": 32.7907,
+   "lon": -117.2509,
+   "credit": "Catamaran Resort via HDOnTap",
+   "url": "https://www.catamaranresort.com/live-cam",
+   "type": "link"
+  },
+  {
+   "id": "bahia",
+   "name": "Bahia Resort bay cam",
+   "region": "PB / MB / OB",
+   "where": "Mission Bay",
+   "lat": 32.7716,
+   "lon": -117.2489,
+   "credit": "Bahia Resort via HDOnTap",
+   "url": "https://www.bahiahotel.com/live-cam",
+   "type": "link"
+  },
+  {
+   "id": "mission-beach",
+   "name": "Mission Beach",
+   "region": "PB / MB / OB",
+   "where": "Mission Beach",
+   "lat": 32.77,
+   "lon": -117.2527,
+   "credit": "The Surfers View",
+   "url": "https://thesurfersview.com/live-cams/california/mission-beach-san-diego-surf-cam-and-report/",
+   "type": "link"
+  },
+  {
+   "id": "mission-bay-resort",
+   "name": "Mission Bay Resort",
+   "region": "PB / MB / OB",
+   "where": "Mission Bay",
+   "lat": 32.7781,
+   "lon": -117.2165,
+   "credit": "Mission Bay Resort",
+   "url": "https://www.missionbayresort.com/webcam/",
+   "type": "link"
+  },
+  {
+   "id": "ocean-beach",
+   "name": "Ocean Beach surf & Newport Ave",
+   "region": "PB / MB / OB",
+   "where": "Ocean Beach",
+   "lat": 32.7489,
+   "lon": -117.2524,
+   "credit": "Ocean Beach MainStreet Association x HD Relay",
+   "url": "https://oceanbeachsandiego.com/media/ob-beach-cam",
+   "type": "link"
+  },
+  {
+   "id": "mission-crystal",
+   "name": "Crystal Pier (PB)",
+   "region": "PB / MB / OB",
+   "where": "Pacific Beach",
+   "lat": 32.7935,
+   "lon": -117.2553,
+   "credit": "HDOnTap",
+   "url": "https://hdontap.com/stream/475932/mission-beach-and-crystal-pier-live-webcam/",
+   "type": "snapshot",
+   "views": [
+    {
+     "label": "Crystal Pier",
+     "src": "https://storage.hdontap.com/wowza_stream_thumbnails/snapshot_hosb6_hdontap_mission_beach.stream.jpg"
+    }
+   ],
+   "pane": true
+  },
+  {
+   "id": "ob-pier",
+   "name": "Ocean Beach Pier",
+   "region": "PB / MB / OB",
+   "where": "Ocean Beach",
+   "lat": 32.7493,
+   "lon": -117.2535,
+   "credit": "SkylineWebcams",
+   "url": "https://www.skylinewebcams.com/webcam/united-states/california/san-diego/ocean-beach.html",
+   "type": "link"
+  },
+  {
+   "id": "point-loma",
+   "name": "Point Loma",
+   "region": "PB / MB / OB",
+   "where": "Point Loma",
+   "lat": 32.721,
+   "lon": -117.242,
+   "credit": "HD Relay",
+   "url": "https://www.youtube.com/@HDrelay",
+   "type": "youtube",
+   "video": "d2i3zYtdfMk"
+  },
+  {
+   "id": "shelter-pier",
+   "name": "Shelter Island Pier",
+   "region": "San Diego Bay",
+   "where": "Shelter Island",
+   "lat": 32.7136,
+   "lon": -117.2297,
+   "credit": "San Diego Web Cam",
+   "url": "https://www.youtube.com/watch?v=UnTDO-7BV1k",
+   "type": "link"
+  },
+  {
+   "id": "shelter-4k",
+   "name": "Shelter Island 4K",
+   "region": "San Diego Bay",
+   "where": "Shelter Island",
+   "lat": 32.7162,
+   "lon": -117.2268,
+   "credit": "San Diego Web Cam",
+   "url": "https://www.youtube.com/@SanDiegoWebCam",
+   "type": "youtube",
+   "video": "OUB8NDFSmFI"
+  },
+  {
+   "id": "shelter-n",
+   "name": "Shelter Island north",
+   "region": "San Diego Bay",
+   "where": "Shelter Island",
+   "lat": 32.7188,
+   "lon": -117.2286,
+   "credit": "San Diego Web Cam",
+   "url": "https://www.youtube.com/@SanDiegoWebCam",
+   "type": "youtube",
+   "video": "ct7IRmzDggk"
+  },
+  {
+   "id": "harbor-island",
+   "name": "Harbor Island 4K",
+   "region": "San Diego Bay",
+   "where": "Tom Ham's Lighthouse",
+   "lat": 32.7246,
+   "lon": -117.1918,
+   "credit": "San Diego Web Cam",
+   "url": "https://www.youtube.com/@SanDiegoWebCam",
+   "type": "youtube",
+   "video": "iaBfYxbmwXA"
+  },
+  {
+   "id": "harbor-island-s",
+   "name": "Harbor Island south",
+   "region": "San Diego Bay",
+   "where": "Harbor Island",
+   "lat": 32.7232,
+   "lon": -117.1936,
+   "credit": "San Diego Web Cam",
+   "url": "https://www.youtube.com/@SanDiegoWebCam",
+   "type": "youtube",
+   "video": "fc58f5x18-w"
+  },
+  {
+   "id": "sdwc-tour",
+   "name": "San Diego Web Cam rotating tour",
+   "region": "San Diego Bay",
+   "where": "All their cameras",
+   "lat": 32.7196,
+   "lon": -117.1745,
+   "credit": "San Diego Web Cam",
+   "url": "https://www.youtube.com/@SanDiegoWebCam",
+   "type": "youtube",
+   "video": "edz0ux7JClE"
+  },
+  {
+   "id": "maritime",
+   "name": "Maritime Museum harbor view",
+   "region": "San Diego Bay",
+   "where": "Embarcadero",
+   "lat": 32.7205,
+   "lon": -117.1735,
+   "credit": "Maritime Museum of San Diego x EarthCam",
+   "url": "https://sdmaritime.org/visit/earth-cam/",
+   "type": "iframe",
+   "src": "https://share.earthcam.net/public/tJ90CoLmq7TzrY396Yd88DKn3tE2cEsRs1zRQRU8eIc/san_diego/harbor_view"
+  },
+  {
+   "id": "bay-east",
+   "name": "San Diego Bay east",
+   "region": "San Diego Bay",
+   "where": "Seaport Village",
+   "lat": 32.709,
+   "lon": -117.1708,
+   "credit": "San Diego Web Cam",
+   "url": "https://www.youtube.com/@SanDiegoWebCam",
+   "type": "youtube",
+   "video": "OAk3giBu5_k"
+  },
+  {
+   "id": "downtown-hdontap",
+   "name": "Downtown San Diego",
+   "region": "San Diego Bay",
+   "where": "Downtown",
+   "lat": 32.7157,
+   "lon": -117.1611,
+   "credit": "HDOnTap",
+   "url": "https://hdontap.com/index.php/video/stream/live-cam-downtown-san-diego",
+   "type": "link"
+  },
+  {
+   "id": "coasterra",
+   "name": "Bay & Coronado Bridge from Coasterra",
+   "region": "San Diego Bay",
+   "where": "Harbor Island",
+   "lat": 32.7259,
+   "lon": -117.189,
+   "credit": "SkylineWebcams",
+   "url": "https://www.skylinewebcams.com/webcam/united-states/california/san-diego/san-diego.html",
+   "type": "link"
+  },
+  {
+   "id": "cabrillo",
+   "name": "Cabrillo National Monument",
+   "region": "San Diego Bay",
+   "where": "Point Loma",
+   "lat": 32.6726,
+   "lon": -117.2415,
+   "credit": "SkylineWebcams",
+   "url": "https://www.skylinewebcams.com/webcam/united-states/california/san-diego/san-diego-cabrillo-national-monument.html",
+   "type": "link"
+  },
+  {
+   "id": "sd-bay-earthcam",
+   "name": "San Diego Bay",
+   "region": "San Diego Bay",
+   "where": "San Diego Bay",
+   "lat": 32.7155,
+   "lon": -117.18,
+   "credit": "Paul Hartley Realty x EarthCam",
+   "url": "https://www.earthcam.com/usa/california/sandiego/bay/",
+   "type": "link"
+  },
+  {
+   "id": "hotel-del",
+   "name": "Hotel del Coronado",
+   "region": "South Bay",
+   "where": "Coronado",
+   "lat": 32.6806,
+   "lon": -117.1786,
+   "credit": "Hotel del Coronado",
+   "url": "https://www.hoteldel.com/live-webcam/",
+   "type": "link"
+  },
+  {
+   "id": "hotel-del-north",
+   "name": "Hotel del Coronado, north beach",
+   "region": "South Bay",
+   "where": "Coronado",
+   "lat": 32.6834,
+   "lon": -117.1797,
+   "credit": "Hotel del Coronado via HDOnTap",
+   "url": "https://hdontap.com/stream/327869/hotel-del-coronado-north-roaming-live-cam/",
+   "type": "link"
+  },
+  {
+   "id": "glorietta-inn",
+   "name": "Glorietta Bay Inn",
+   "region": "South Bay",
+   "where": "Coronado",
+   "lat": 32.6789,
+   "lon": -117.1747,
+   "credit": "Glorietta Bay Inn via The Surfers View",
+   "url": "https://www.gloriettabayinn.com/webcam.php",
+   "type": "link"
+  },
+  {
+   "id": "glorietta",
+   "name": "Glorietta Bay marina",
+   "region": "South Bay",
+   "where": "Coronado",
+   "lat": 32.6772,
+   "lon": -117.173,
+   "credit": "HD Beach Cams",
+   "url": "https://www.youtube.com/watch?v=ED5fI1ZFHvo",
+   "type": "link"
+  }
+ ],
+ "surfline": [
+  {
+   "id": "sl-583497cf3421b20545c4b534",
+   "name": "15th St. Del Mar",
+   "spot": "del-mar",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088af?camId=583497cf3421b20545c4b534"
+  },
+  {
+   "id": "sl-583497da3421b20545c4b535",
+   "name": "25th St. Del Mar",
+   "spot": "del-mar",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088af?camId=583497da3421b20545c4b535"
+  },
+  {
+   "id": "sl-60217e6509d50e645947efb6",
+   "name": "Swami's Action Cam",
+   "spot": "swamis",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b4?camId=60217e6509d50e645947efb6"
+  },
+  {
+   "id": "sl-69bec9d37e7176f6554d5c00",
+   "name": "Action Cam",
+   "spot": null,
+   "region": "Other",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b3?camId=69bec9d37e7176f6554d5c00"
+  },
+  {
+   "id": "sl-69dbca33ed5b8764591a17f7",
+   "name": "Action Cam",
+   "spot": null,
+   "region": "Other",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a770883f?camId=69dbca33ed5b8764591a17f7"
+  },
+  {
+   "id": "sl-583496283421b20545c4b523",
+   "name": "Beacons",
+   "spot": "beacons",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088a0?camId=583496283421b20545c4b523"
+  },
+  {
+   "id": "sl-6258488c100af10f4b804475",
+   "name": "Beacons North",
+   "spot": "beacons",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088a0?camId=6258488c100af10f4b804475"
+  },
+  {
+   "id": "sl-5cd2f613e64ac813641c836a",
+   "name": "Blacks Overview",
+   "spot": "blacks",
+   "region": "La Jolla",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a770883b?camId=5cd2f613e64ac813641c836a"
+  },
+  {
+   "id": "sl-5bfda1b373e2db77d225c374",
+   "name": "Carlsbad State Beach North",
+   "spot": "tamarack",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5bfdced06871990001fd9ff2?camId=5bfda1b373e2db77d225c374"
+  },
+  {
+   "id": "sl-5bfda1f033218e72e882d24c",
+   "name": "Carlsbad State Beach South",
+   "spot": "tamarack",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5bfdced06871990001fd9ff2?camId=5bfda1f033218e72e882d24c"
+  },
+  {
+   "id": "sl-5fc81481bceda0d20ff8ac1f",
+   "name": "D Street",
+   "spot": "encinitas",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b7?camId=5fc81481bceda0d20ff8ac1f"
+  },
+  {
+   "id": "sl-69a9bd83dd8c3cbd99613726",
+   "name": "D Street Overview",
+   "spot": "encinitas",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b7?camId=69a9bd83dd8c3cbd99613726"
+  },
+  {
+   "id": "sl-5d76861d21fb308ac473d46c",
+   "name": "Del Mar",
+   "spot": "del-mar",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088af?camId=5d76861d21fb308ac473d46c"
+  },
+  {
+   "id": "sl-5b47dc4d49d3d8001a29f2d6",
+   "name": "Del Mar Beachbreak",
+   "spot": "del-mar",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088af?camId=5b47dc4d49d3d8001a29f2d6"
+  },
+  {
+   "id": "sl-5bfd9f3d7dccf897cf966cc1",
+   "name": "Forster St. Oceanside",
+   "spot": "oceanside-pier",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5bec658795aee10001fadde5?camId=5bfd9f3d7dccf897cf966cc1"
+  },
+  {
+   "id": "sl-58349979e411dc743a5d5292",
+   "name": "George's",
+   "spot": null,
+   "region": "Other",
+   "url": "https://www.surfline.com/surf-report/584204214e65fad6a7709d1a?camId=58349979e411dc743a5d5292"
+  },
+  {
+   "id": "sl-58a37450ea714bf7668c0001",
+   "name": "Grandview",
+   "spot": "beacons",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a770889f?camId=58a37450ea714bf7668c0001"
+  },
+  {
+   "id": "sl-69405a22985a5f9de4af74f2",
+   "name": "Grandview South",
+   "spot": "beacons",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a770889f?camId=69405a22985a5f9de4af74f2"
+  },
+  {
+   "id": "sl-58349a78e411dc743a5d529c",
+   "name": "Imperial Pier, Northside",
+   "spot": "imperial-beach",
+   "region": "South Bay",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708844?camId=58349a78e411dc743a5d529c"
+  },
+  {
+   "id": "sl-58349a7fe411dc743a5d529d",
+   "name": "Imperial Pier, Southside",
+   "spot": "imperial-beach",
+   "region": "South Bay",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708844?camId=58349a7fe411dc743a5d529d"
+  },
+  {
+   "id": "sl-66915d0e32f7db9144c7e8e3",
+   "name": "La Jolla Shores",
+   "spot": "scripps",
+   "region": "La Jolla",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088cc?camId=66915d0e32f7db9144c7e8e3"
+  },
+  {
+   "id": "sl-58349b9b3421b20545c4b54d",
+   "name": "La Jolla Shores Overview",
+   "spot": "scripps",
+   "region": "La Jolla",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088cc?camId=58349b9b3421b20545c4b54d"
+  },
+  {
+   "id": "sl-58349c99e411dc743a5d52b6",
+   "name": "Mission Beach",
+   "spot": "mission-beach",
+   "region": "PB / MB / OB",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708842?camId=58349c99e411dc743a5d52b6"
+  },
+  {
+   "id": "sl-66a14e5058fecf2f588753e3",
+   "name": "Mission Beach South",
+   "spot": "mission-beach",
+   "region": "PB / MB / OB",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708842?camId=66a14e5058fecf2f588753e3"
+  },
+  {
+   "id": "sl-5fc814ba28bffe4023d0359a",
+   "name": "Moonlight State Beach",
+   "spot": "encinitas",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088a3?camId=5fc814ba28bffe4023d0359a"
+  },
+  {
+   "id": "sl-5fc814d534ac01c87fd7fba6",
+   "name": "Moonlight State Beach North",
+   "spot": "encinitas",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088a3?camId=5fc814d534ac01c87fd7fba6"
+  },
+  {
+   "id": "sl-60a2f4a5223e1500a125ce5e",
+   "name": "Northside Overview",
+   "spot": "oceanside-pier",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708835?camId=60a2f4a5223e1500a125ce5e"
+  },
+  {
+   "id": "sl-58349e42e411dc743a5d52c4",
+   "name": "Northside Pier Bowl",
+   "spot": "oceanside-pier",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708835?camId=58349e42e411dc743a5d52c4"
+  },
+  {
+   "id": "sl-58349e173421b20545c4b564",
+   "name": "Ocean Beach SD",
+   "spot": "ocean-beach",
+   "region": "PB / MB / OB",
+   "url": "https://www.surfline.com/surf-report/69c35881864fd030017ba7e9?camId=58349e173421b20545c4b564"
+  },
+  {
+   "id": "sl-6166121702b3701f2b785919",
+   "name": "Oceanside Harbor",
+   "spot": "oceanside-harbor",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708832?camId=6166121702b3701f2b785919"
+  },
+  {
+   "id": "sl-58349e3ae411dc743a5d52c3",
+   "name": "Oceanside Harbor, North Jetty",
+   "spot": "oceanside-harbor",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708832?camId=58349e3ae411dc743a5d52c3"
+  },
+  {
+   "id": "sl-5bedd5ef73e2db033c225d78",
+   "name": "Oceanside Harbor, South Jetty",
+   "spot": "oceanside-harbor",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708832?camId=5bedd5ef73e2db033c225d78"
+  },
+  {
+   "id": "sl-5f29e43f4a641b0b4103763b",
+   "name": "Old Man's at Tourmaline",
+   "spot": "tourmaline",
+   "region": "PB / MB / OB",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088c4?camId=5f29e43f4a641b0b4103763b"
+  },
+  {
+   "id": "sl-583496ce3421b20545c4b52a",
+   "name": "Cardiff Reef / San Elijo Overview",
+   "spot": "cardiff",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b1?camId=583496ce3421b20545c4b52a"
+  },
+  {
+   "id": "sl-5834a07ee411dc743a5d52e6",
+   "name": "Overview",
+   "spot": null,
+   "region": "Other",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b3?camId=5834a07ee411dc743a5d52e6"
+  },
+  {
+   "id": "sl-59aed8c5a336735a6a5a9f81",
+   "name": "Overview",
+   "spot": null,
+   "region": "Other",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a770883f?camId=59aed8c5a336735a6a5a9f81"
+  },
+  {
+   "id": "sl-58349ea13421b20545c4b568",
+   "name": "Pacific Beach",
+   "spot": "pacific-beach",
+   "region": "PB / MB / OB",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708841?camId=58349ea13421b20545c4b568"
+  },
+  {
+   "id": "sl-618c4588caecb561da600adf",
+   "name": "Pacific Beach Drive",
+   "spot": "pacific-beach",
+   "region": "PB / MB / OB",
+   "url": "https://www.surfline.com/surf-report/69c35681d99cd1757c7bf5d3?camId=618c4588caecb561da600adf"
+  },
+  {
+   "id": "sl-609c50c9e26f8335c3984406",
+   "name": "Pipes",
+   "spot": "cardiff",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5c008f5313603c0001df5318?camId=609c50c9e26f8335c3984406"
+  },
+  {
+   "id": "sl-58349f3e3421b20545c4b570",
+   "name": "Ponto Jetties",
+   "spot": "ponto",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088a5?camId=58349f3e3421b20545c4b570"
+  },
+  {
+   "id": "sl-58349f443421b20545c4b571",
+   "name": "Ponto North",
+   "spot": "ponto",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088a5?camId=58349f443421b20545c4b571"
+  },
+  {
+   "id": "sl-66b50e226e8cdf792922fe41",
+   "name": "Ponto South",
+   "spot": "ponto",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088a5?camId=66b50e226e8cdf792922fe41"
+  },
+  {
+   "id": "sl-5db782d6dceace3899fc80b9",
+   "name": "Ponto South Overview",
+   "spot": "ponto",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088a5?camId=5db782d6dceace3899fc80b9"
+  },
+  {
+   "id": "sl-5c78a1e164888455c5fe2f54",
+   "name": "Reed Avenue",
+   "spot": "pacific-beach",
+   "region": "PB / MB / OB",
+   "url": "https://www.surfline.com/surf-report/69c35681d99cd1757c7bf5d3?camId=5c78a1e164888455c5fe2f54"
+  },
+  {
+   "id": "sl-58349ffa3421b20545c4b57f",
+   "name": "San Elijo Campground Overview",
+   "spot": "cardiff",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b8?camId=58349ffa3421b20545c4b57f"
+  },
+  {
+   "id": "sl-5bfd9fd773e2dbeee325c2ea",
+   "name": "San Elijo State Beach North",
+   "spot": "cardiff",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b8?camId=5bfd9fd773e2dbeee325c2ea"
+  },
+  {
+   "id": "sl-5c3656f95c3187527da49693",
+   "name": "San Elijo State Beach South",
+   "spot": "cardiff",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b8?camId=5c3656f95c3187527da49693"
+  },
+  {
+   "id": "sl-5cf9cab8d23ea6772d19cddf",
+   "name": "Scripps Pier, Northside",
+   "spot": "scripps",
+   "region": "La Jolla",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708839?camId=5cf9cab8d23ea6772d19cddf"
+  },
+  {
+   "id": "sl-5834a0733421b20545c4b584",
+   "name": "Scripps Pier, Southside",
+   "spot": "scripps",
+   "region": "La Jolla",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708839?camId=5834a0733421b20545c4b584"
+  },
+  {
+   "id": "sl-5bfda25733218e11c882d257",
+   "name": "South Oceanside",
+   "spot": "oceanside-pier",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708835?camId=5bfda25733218e11c882d257"
+  },
+  {
+   "id": "sl-583496d7e411dc743a5d5277",
+   "name": "South Peak",
+   "spot": "cardiff",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b1?camId=583496d7e411dc743a5d5277"
+  },
+  {
+   "id": "sl-69f4f0f2f55c772e4e8bcc28",
+   "name": "Southside Action Cam",
+   "spot": "oceanside-pier",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708835?camId=69f4f0f2f55c772e4e8bcc28"
+  },
+  {
+   "id": "sl-60a2f272145c3bd06b9b71b7",
+   "name": "Southside Overview",
+   "spot": "oceanside-pier",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708835?camId=60a2f272145c3bd06b9b71b7"
+  },
+  {
+   "id": "sl-58349e4a3421b20545c4b566",
+   "name": "Southside Pier Bowl",
+   "spot": "oceanside-pier",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708835?camId=58349e4a3421b20545c4b566"
+  },
+  {
+   "id": "sl-5ecd3657bc393a809da225e8",
+   "name": "Suckouts",
+   "spot": "cardiff",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b1?camId=5ecd3657bc393a809da225e8"
+  },
+  {
+   "id": "sl-6a176268c039751189f80e2b",
+   "name": "Suckouts Action Cam",
+   "spot": "cardiff",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b1?camId=6a176268c039751189f80e2b"
+  },
+  {
+   "id": "sl-5834a10be411dc743a5d52ec",
+   "name": "Sunset Cliffs",
+   "spot": "sunset-cliffs",
+   "region": "PB / MB / OB",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708840?camId=5834a10be411dc743a5d52ec"
+  },
+  {
+   "id": "sl-5834a1203421b20545c4b590",
+   "name": "Swami's",
+   "spot": "swamis",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088b4?camId=5834a1203421b20545c4b590"
+  },
+  {
+   "id": "sl-5834a126e411dc743a5d52ee",
+   "name": "Tamarack",
+   "spot": "tamarack",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a7708837?camId=5834a126e411dc743a5d52ee"
+  },
+  {
+   "id": "sl-5c3658d3d24d0fd42180c564",
+   "name": "Terra Mar Point",
+   "spot": "terramar",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088a6?camId=5c3658d3d24d0fd42180c564"
+  },
+  {
+   "id": "sl-5bfd9f8f7dccf8788f966cc3",
+   "name": "The Rock Oceanside",
+   "spot": "oceanside-pier",
+   "region": "North County",
+   "url": "https://www.surfline.com/surf-report/5c0060aa12c17b0001a78941?camId=5bfd9f8f7dccf8788f966cc3"
+  },
+  {
+   "id": "sl-5bfda04573e2db79ca25c307",
+   "name": "Torrey Pines Overview",
+   "spot": "torrey-pines",
+   "region": "La Jolla",
+   "url": "https://www.surfline.com/surf-report/584204204e65fad6a7709994?camId=5bfda04573e2db79ca25c307"
+  },
+  {
+   "id": "sl-5834a1793421b20545c4b593",
+   "name": "Torrey Pines State Beach",
+   "spot": "torrey-pines",
+   "region": "La Jolla",
+   "url": "https://www.surfline.com/surf-report/584204204e65fad6a7709994?camId=5834a1793421b20545c4b593"
+  },
+  {
+   "id": "sl-5fc81527bceda049ecf8ac63",
+   "name": "Torrey Pines State Beach North",
+   "spot": "torrey-pines",
+   "region": "La Jolla",
+   "url": "https://www.surfline.com/surf-report/584204204e65fad6a7709994?camId=5fc81527bceda049ecf8ac63"
+  },
+  {
+   "id": "sl-5fc815430279d0502a5d0645",
+   "name": "Torrey Pines State Beach South",
+   "spot": "torrey-pines",
+   "region": "La Jolla",
+   "url": "https://www.surfline.com/surf-report/584204204e65fad6a7709994?camId=5fc815430279d0502a5d0645"
+  },
+  {
+   "id": "sl-5cafda1cecc2efb98fc577f9",
+   "name": "Tourmaline",
+   "spot": "tourmaline",
+   "region": "PB / MB / OB",
+   "url": "https://www.surfline.com/surf-report/5842041f4e65fad6a77088c4?camId=5cafda1cecc2efb98fc577f9"
+  }
+ ],
+ "buoys": [
+  {
+   "id": "46224",
+   "name": "Oceanside Offshore",
+   "lat": 33.178,
+   "lon": -117.472
+  },
+  {
+   "id": "46274",
+   "name": "Leucadia Nearshore",
+   "lat": 33.062,
+   "lon": -117.314
+  },
+  {
+   "id": "46266",
+   "name": "Del Mar Nearshore",
+   "lat": 32.957,
+   "lon": -117.279
+  },
+  {
+   "id": "46225",
+   "name": "Torrey Pines Outer",
+   "lat": 32.933,
+   "lon": -117.391
+  },
+  {
+   "id": "46254",
+   "name": "Scripps Nearshore",
+   "lat": 32.868,
+   "lon": -117.267
+  },
+  {
+   "id": "46258",
+   "name": "Mission Bay West",
+   "lat": 32.749,
+   "lon": -117.502
+  },
+  {
+   "id": "46232",
+   "name": "Point Loma South",
+   "lat": 32.517,
+   "lon": -117.425
+  },
+  {
+   "id": "46086",
+   "name": "San Clemente Basin (wind)",
+   "lat": 32.504,
+   "lon": -118.029
+  }
+ ],
+ "tide_station": {
+  "id": "9410230",
+  "name": "La Jolla (Scripps Pier)"
+ }
+}

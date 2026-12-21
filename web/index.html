@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SD Surf</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🌊 <b>SD Surf</b> <span id="version" class="muted"></span></div>
+    <nav>
+      <button data-view="forecast" class="active">Forecast</button>
+      <button data-view="map">Map</button>
+      <button data-view="cams">Cams</button>
+      <button data-view="buoys">Buoys</button>
+    </nav>
+    <div class="updated muted" id="updated"></div>
+  </header>
+
+  <main>
+    <section id="view-forecast" class="view active">
+      <aside id="spot-list"></aside>
+      <article id="spot-detail"><div class="loading">Loading forecast…</div></article>
+    </section>
+
+    <section id="view-map" class="view">
+      <div id="map"></div>
+      <div class="map-legend">
+        <label><input type="checkbox" data-layer="spots" checked> Surf spots</label>
+        <label><input type="checkbox" data-layer="cams" checked> Cams</label>
+        <label><input type="checkbox" data-layer="buoys" checked> Buoys</label>
+        <div class="small muted" style="margin-top:6px">
+          <span class="dot" style="background:#e0245e"></span> live video &nbsp;
+          <span class="dot" style="background:#2563eb"></span> still &nbsp;
+          <span class="dot" style="background:#a855f7"></span> owner site
+        </div>
+      </div>
+    </section>
+
+    <section id="view-cams" class="view">
+      <div class="toolbar">
+        <div id="region-filter" class="chips"></div>
+        <label class="toggle"><input type="checkbox" id="playable-only"> Only cams that play here</label>
+      </div>
+      <div id="cam-grid" class="cam-grid"></div>
+      <h2 class="section-title">Surfline cams <span class="muted">(open on surfline.com; Premium for most)</span></h2>
+      <div id="surfline-list" class="surfline-list"></div>
+    </section>
+
+    <section id="view-buoys" class="view">
+      <div id="buoy-grid" class="buoy-grid"><div class="loading">Loading buoys…</div></div>
+      <p class="muted small">Realtime observations from CDIP / NOAA NDBC. Heights are significant wave height (open ocean), not surf height.</p>
+    </section>
+  </main>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-body">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
