@@ -6,8 +6,8 @@ project_name = "SurfCams"
 bundle = "io.github.jakemann12"
 version = "0.0.0"
 url = "https://github.com/JakeMann12/SurfCam"
-license.text = "Personal use"
-author = "Jake Mann"
+license = "LicenseRef-Personal"
+authors = [{ name = "Jake Mann" }]
 
 [tool.briefcase.app.surfcams_ios]
 formal_name = "SurfCams"
