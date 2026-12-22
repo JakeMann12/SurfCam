@@ -1,0 +1,21 @@
+# BeeWare Briefcase config for the iPhone build (see .github/workflows/ios.yml).
+# The workflow copies surfcams.py, catalog.json and web/ into this folder before building, and stamps
+# `version` from surfcams.__version__ and `build` from the workflow run number.
+[tool.briefcase]
+project_name = "SurfCams"
+bundle = "io.github.jakemann12"
+version = "0.0.0"
+url = "https://github.com/JakeMann12/SurfCam"
+license.text = "Personal use"
+author = "Jake Mann"
+
+[tool.briefcase.app.surfcams_ios]
+formal_name = "SurfCams"
+description = "San Diego surf cams, forecast, tides and buoys"
+build = "1"
+sources = ["surfcams_ios", "surfcams.py", "catalog.json", "web"]
+requires = []
+
+[tool.briefcase.app.surfcams_ios.iOS]
+requires = ["toga-iOS~=0.5.0"]
+info."NSAppTransportSecurity" = { NSAllowsLocalNetworking = true, NSAllowsArbitraryLoadsInWebContent = true }
