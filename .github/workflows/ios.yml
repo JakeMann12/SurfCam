@@ -16,7 +16,8 @@ concurrency:
 
 jobs:
   ipa:
-    runs-on: macos-15
+    # Intel image: GitHub's arm64 macOS pool is often capacity-constrained and jobs time out queued.
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
 
