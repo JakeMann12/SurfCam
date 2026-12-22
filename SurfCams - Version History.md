@@ -30,6 +30,11 @@ Bump `__version__` in `surfcams.py` for every change (MAJOR.MINOR.PATCH) and add
 - Spots can pin their main cam with `"default_cam"` in `catalog.json`. Tourmaline now defaults to the
   north-facing HDOnTap "Pacific Beach Live Surf Webcam" (186699) instead of the Crystal Pier still.
 
+## v1.3.0 - December 21st 2026 4:50 pm PST - JakeMonarchMann
+- iPhone app: every push to `main` builds an unsigned `SurfCams.ipa` (GitHub Actions, BeeWare Briefcase)
+  and publishes it to the `ios-latest` release for sideloading with Sideloadly / AltStore. The app runs
+  the same server in-process and shows the dashboard in a WebView.
+
 ## v1.1.0 - December 21st 2026 2:35 pm PST - JakeMonarchMann
 - Cams whose operators block embedding (HDOnTap, SkylineWebcams, etc.) now play in a single reusable
   pop-out window docked to the right of the screen instead of a new tab.

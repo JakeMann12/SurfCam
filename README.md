@@ -23,6 +23,15 @@ Or double-click `run_gui.bat`. The server itself uses only the Python standard l
 Edge or Chrome. VS Code's built-in browser doesn't include the video codecs that YouTube and IPCamLive
 need. Owner-site cams open in a reusable pop-out window instead of the side pane.
 
+## iPhone app (sideload)
+Every push to `main` runs [.github/workflows/ios.yml](.github/workflows/ios.yml). It builds an unsigned
+`SurfCams.ipa` and publishes it to the
+[`ios-latest` release](https://github.com/JakeMann12/SurfCam/releases/tag/ios-latest). The IPA is also
+attached to each run as an artifact. Install it with Sideloadly or AltStore, which re-sign it with your
+Apple ID. A free Apple ID's signature expires after 7 days, so re-sideload after that. The app
+(`ios/`, BeeWare Briefcase + Toga) runs the same `surfcams.py` server inside the app and shows the
+dashboard in a WebView. Owner-site cams (pop-out/side-pane ones) don't open in the app.
+
 ## Tabs
 - **Forecast**: pick a spot on the left. You get the nearest cams, the current surf estimate and rating,
   swells, wind, tide, water temperature, sun times, 7-day surf/wind/tide charts and a day table.

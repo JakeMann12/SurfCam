@@ -31,7 +31,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 # Bump on every change (see "SurfCams - Version History.md").
-__version__ = "1.2.1"
+__version__ = "1.3.0"
 
 HERE = Path(__file__).resolve().parent
 WEB_DIR = HERE / "web"
